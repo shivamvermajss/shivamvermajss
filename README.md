@@ -1,7 +1,7 @@
 <!-- ==================== HERO BANNER ==================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e1b4b,70:0f4c81,100:0284c7&height=210&section=header&text=SHIVAM%20VERMA&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20Backend%20Architecture%20%E2%80%A2%20AI%20%26%20Real-Time%20Systems&descSize=17&descColor=38BDF8&descAlignY=60&animation=fadeIn" alt="Shivam Verma Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e1b4b,70:0f4c81,100:0284c7&height=210&section=header&text=SHIVAM%20VERMA&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20Backend%20Architecture%20%E2%80%A2%20AI%20%2B%20Real-Time%20Systems&descSize=16&descAlignY=60&animation=fadeIn" alt="Shivam Verma Banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=42&lines=Building+production-ready+SaaS+%26+MERN+applications;Architecting+scalable+Node.js%2C+MySQL+%26+Redis+backends;Shipping+AI-powered+%26+real-time+WebSocket+products;Final+Year+B.Tech+CSE+%E2%80%A2+DSA+in+Java+%E2%80%A2+Noida%2C+India" alt="Typing SVG" />
