@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:1e1b4b,70:0f4c81,100:0284c7&height=210&section=header&text=SHIVAM%20VERMA&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Engineer%20%E2%80%A2%20Backend%20Architecture%20%E2%80%A2%20AI%20%2B%20Real-Time%20Systems&descSize=16&descAlignY=60&animation=fadeIn" alt="Shivam Verma Banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=42&lines=Building+production-ready+SaaS+%26+MERN+applications;Architecting+scalable+Node.js%2C+MySQL+%26+Redis+backends;Shipping+AI-powered+%26+real-time+WebSocket+products;Final+Year+B.Tech+CSE+%E2%80%A2+DSA+in+Java+%E2%80%A2+Noida%2C+India" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=42&lines=Building+production-ready+SaaS+%26+MERN+applications;Architecting+scalable+Node.js%2C+MySQL+%26+Redis+backends;Shipping+AI-powered+%26+real-time+WebSocket+products;B.Tech+CSE+%2726+Graduate+%E2%80%A2+DSA+in+Java+%E2%80%A2+Noida%2C+India" alt="Typing SVG" />
 </a>
 
 <br />
@@ -44,7 +44,7 @@
 <tr>
 <td width="58%" valign="top">
 
-I'm **Shivam Verma**, a **Final Year B.Tech CSE** student based in **Noida, India**, focused on taking software from **concept → architecture → code → production deployment**.
+I'm **Shivam Verma**, a **B.Tech CSE '26 graduate** (**JSS Academy of Technical Education, Noida** · **7.77 CGPA**), focused on taking software from **concept → architecture → code → production deployment**.
 
 - **Full-Stack Product Engineering** — React, Next.js, TypeScript, Node.js, Express, MongoDB & MySQL
 - **Backend & System Design** — RBAC, Redis caching & mutex locks, circuit breakers, cursor pagination, Docker, Swagger & automated Jest testing
@@ -57,20 +57,21 @@ I'm **Shivam Verma**, a **Final Year B.Tech CSE** student based in **Noida, Indi
 
 ```yaml
 developer: Shivam Verma
-education: B.Tech CSE (Final Year)
-location:  Noida, India
+education: B.Tech CSE (2022–2026 · 7.77 CGPA)
+college:   JSSATE, Noida, U.P
+current:   Full Stack Dev Intern @ UXDLab
 primary:
   - TypeScript & JavaScript
   - React / Next.js / Node.js
-  - MongoDB / MySQL / Redis
+  - MongoDB / MySQL / Redis / Firebase
 exploring:
   - Distributed System Design
   - AI Agents & LLM Guardrails
   - Cloud & Containerized APIs
 open_for:
   - Full-Time SWE Roles
-  - Backend / Full-Stack Internships
-  - Freelance & Collaborations
+  - Full-Stack / Backend Engineering
+  - Collaborations & Freelance
 ```
 
 </td>
@@ -79,7 +80,44 @@ open_for:
 
 ---
 
-## <img src="https://img.shields.io/badge/-02-38BDF8?style=flat-square" height="20" /> &nbsp;Flagship Projects
+## <img src="https://img.shields.io/badge/-02-818CF8?style=flat-square" height="20" /> &nbsp;Experience & Certifications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💼 UXDLab
+<sub>`FULL STACK DEVELOPER INTERN (MERN)` · `AUG 2026 – PRESENT` · `NOIDA, U.P`</sub>
+
+- Built responsive interfaces using **React.js, TypeScript & Tailwind CSS**
+- Integrated **REST APIs & Firebase** for real-time workflows & CRUD
+- Delivered auth, **RBAC**, search, filtering, pagination & forms
+- Debugged and optimized scalable frontend–backend integrations
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 SmartBridge & SmartInternz
+<sub>`FULL STACK DEVELOPER INTERN (MERN)` · `SEP 2025 – NOV 2025` · `REMOTE`</sub>
+
+- Shipped MERN applications improving overall performance by **25%**
+- Designed RESTful APIs handling auth, data flow & backend ops
+- Implemented **JWT auth & RBAC** securing access for **100+ users**
+- Optimized backend logic reducing API response time by **30%**
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle%20Cloud%202025-AI%20Foundations%20Associate-C74634?style=flat-square&labelColor=161B22" alt="OCI 2025 AI Foundations Associate" />
+  <img src="https://img.shields.io/badge/Infosys%20Springboard-Python%20Certified-007CC3?style=flat-square&labelColor=161B22&logo=python&logoColor=white" alt="Python Certification" />
+  <img src="https://img.shields.io/badge/Forage-Software%20Engineering%20Simulation-38BDF8?style=flat-square&labelColor=161B22" alt="Forage SWE Simulation" />
+</p>
+
+---
+
+## <img src="https://img.shields.io/badge/-03-38BDF8?style=flat-square" height="20" /> &nbsp;Flagship Projects
 
 <table>
 <tr>
@@ -196,7 +234,7 @@ Instant real-time chat app inspired by modern DMs with presence indicators, imag
 
 ---
 
-## <img src="https://img.shields.io/badge/-03-818CF8?style=flat-square" height="20" /> &nbsp;Backend & System Design Engineering
+## <img src="https://img.shields.io/badge/-04-818CF8?style=flat-square" height="20" /> &nbsp;Backend & System Design Engineering
 
 <table>
 <tr>
@@ -240,7 +278,7 @@ Hyperlocal marketplace backend engineered for scale, fault tolerance, and high-c
 
 ---
 
-## <img src="https://img.shields.io/badge/-04-22D3EE?style=flat-square" height="20" /> &nbsp;More Projects & AI / Data Work
+## <img src="https://img.shields.io/badge/-05-22D3EE?style=flat-square" height="20" /> &nbsp;More Projects & AI / Data Work
 
 | Project | Focus | Stack | Links |
 | :--- | :--- | :--- | :---: |
@@ -273,7 +311,7 @@ Hyperlocal marketplace backend engineered for scale, fault tolerance, and high-c
 
 ---
 
-## <img src="https://img.shields.io/badge/-05-38BDF8?style=flat-square" height="20" /> &nbsp;Tech Stack
+## <img src="https://img.shields.io/badge/-06-38BDF8?style=flat-square" height="20" /> &nbsp;Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,nodejs,express,mongodb,mysql,redis,docker,python,pytorch,flask,java,git,github,vercel,postman&perline=10" alt="Core Technologies" />
@@ -283,16 +321,16 @@ Hyperlocal marketplace backend engineered for scale, fault tolerance, and high-c
 
 | Category | Technologies |
 | :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=646CFF) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0D1117?style=flat-square&logo=framer&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-0D1117?style=flat-square&logo=zod&logoColor=3E67B1) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-0D1117?style=flat-square&logo=redux&logoColor=764ABC) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=646CFF) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0D1117?style=flat-square&logo=framer&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-0D1117?style=flat-square&logo=zod&logoColor=3E67B1) |
 | **Backend & APIs** | ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express.js-0D1117?style=flat-square&logo=express&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20APIs-0D1117?style=flat-square&logo=fastapi&logoColor=38BDF8) ![JWT](https://img.shields.io/badge/JWT%20%2F%20OAuth2-0D1117?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger%20%2F%20OpenAPI-0D1117?style=flat-square&logo=swagger&logoColor=85EA2D) ![Socket.IO](https://img.shields.io/badge/Socket.IO-0D1117?style=flat-square&logo=socketdotio&logoColor=white) ![WebRTC](https://img.shields.io/badge/Agora%20%2F%20PeerJS-0D1117?style=flat-square&logo=webrtc&logoColor=38BDF8) |
-| **Databases & Caching** | ![MongoDB](https://img.shields.io/badge/MongoDB%20Atlas-0D1117?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL%208-0D1117?style=flat-square&logo=mysql&logoColor=4479A1) ![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=FF4438) ![Mongoose](https://img.shields.io/badge/Mongoose-0D1117?style=flat-square&logo=mongoose&logoColor=880000) |
+| **Databases & Caching** | ![MongoDB](https://img.shields.io/badge/MongoDB%20Atlas-0D1117?style=flat-square&logo=mongodb&logoColor=47A248) ![MySQL](https://img.shields.io/badge/MySQL%208-0D1117?style=flat-square&logo=mysql&logoColor=4479A1) ![Redis](https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=FF4438) ![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase&logoColor=FFCA28) ![Mongoose](https://img.shields.io/badge/Mongoose-0D1117?style=flat-square&logo=mongoose&logoColor=880000) |
 | **AI, ML & Data** | ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-0D1117?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB) ![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![Flask](https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=5C3EE8) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![Power BI](https://img.shields.io/badge/Power%20BI-0D1117?style=flat-square) |
 | **DevOps, Testing & Cloud** | ![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED) ![Jest](https://img.shields.io/badge/Jest%20%2B%20Supertest-0D1117?style=flat-square&logo=jest&logoColor=C21325) ![Vercel](https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-0D1117?style=flat-square&logo=render&logoColor=46E3B7) ![Cloudinary](https://img.shields.io/badge/Cloudinary-0D1117?style=flat-square&logo=cloudinary&logoColor=3448C5) ![Razorpay](https://img.shields.io/badge/Razorpay-0D1117?style=flat-square&logo=razorpay&logoColor=3395FF) ![Stripe](https://img.shields.io/badge/Stripe-0D1117?style=flat-square&logo=stripe&logoColor=635BFF) ![Git](https://img.shields.io/badge/Git%20%26%20GitHub-0D1117?style=flat-square&logo=git&logoColor=F05032) |
-| **Core Foundations** | ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00) ![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0D1117?style=flat-square) ![System Design](https://img.shields.io/badge/System%20Design-0D1117?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1) |
+| **Core Foundations** | ![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00) ![C](https://img.shields.io/badge/C-0D1117?style=flat-square&logo=c&logoColor=A8B9CC) ![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0D1117?style=flat-square) ![System Design](https://img.shields.io/badge/System%20Design-0D1117?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1) ![Core CS](https://img.shields.io/badge/OOP%20%E2%80%A2%20DBMS%20%E2%80%A2%20OS%20%E2%80%A2%20CN-0D1117?style=flat-square) |
 
 ---
 
-## <img src="https://img.shields.io/badge/-06-818CF8?style=flat-square" height="20" /> &nbsp;GitHub Analytics
+## <img src="https://img.shields.io/badge/-07-818CF8?style=flat-square" height="20" /> &nbsp;GitHub Analytics
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=shivamvermajss&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=c9d1d9&ring_color=38bdf8&rank_icon=github" alt="GitHub Stats" />
@@ -314,7 +352,7 @@ Hyperlocal marketplace backend engineered for scale, fault tolerance, and high-c
 
 ---
 
-## <img src="https://img.shields.io/badge/-07-22D3EE?style=flat-square" height="20" /> &nbsp;Engineering Philosophy
+## <img src="https://img.shields.io/badge/-08-22D3EE?style=flat-square" height="20" /> &nbsp;Engineering Philosophy
 
 | `01` | **Product First** | Understand the real problem and user flow before writing a single line of code. |
 | :---: | :--- | :--- |
@@ -329,7 +367,7 @@ Hyperlocal marketplace backend engineered for scale, fault tolerance, and high-c
 
 ### Let's Build Something Meaningful 🚀
 
-I'm actively looking for **full-time Software Engineering roles**, **internships**, and **collaborations** on ambitious web, backend, and AI products.
+I'm actively looking for **full-time Software Engineering, Full-Stack & Backend roles** and **collaborations** on ambitious web, backend, and AI products.
 
 <p align="center">
   <a href="mailto:shivamvermacse2026@gmail.com">
